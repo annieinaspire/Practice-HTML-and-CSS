@@ -1,0 +1,73 @@
+/* id selectors */
+/* div#id-need-to-be-unique-in-a-page {
+    background-color: lightgray;
+    padding: 20px;
+} */
+
+/* class selectors */
+/* p.error {
+    color: red;
+}
+
+p.success {
+    color: green;
+}
+
+p.success.feedback {
+    border: 1px dashed green;
+} */
+
+/* class selectors VS decendant selectors */
+
+/* class selectors */
+/* div.error {
+    color: red;
+} */
+
+/* decendant selectors */
+/* div .error {
+    color: green;
+} */
+
+/* styling links */
+
+/* exact match "https://www.thenetninja.co.uk" */
+/* a[href="https://www.thenetninja.co.uk"] {
+    color: white;
+    background-color: green;
+    text-decoration: none;
+    font-weight: bold;
+    text-transform: uppercase;
+} */
+
+/* include "google" */
+/* a[href*="google"] {
+    color: white;
+    background-color: red;
+    border: 2px solid blue;
+} */
+
+/* ends with "tw" */
+/* a[href$="tw"] {
+    color: white;
+    background-color: blue;
+    border: 2px solid black;
+} */
+
+/* inheritance and specifity 越下面越優先 但是更specific更優先 */
+div {
+    border: 1px solid gray;
+    margin: 40px;
+    color: lightcoral;
+    font-weight: bold;
+}
+
+div p {
+    border: inherit;
+    margin: inherit;
+    color: crimson;
+}
+
+p {
+    color: orange;
+}
